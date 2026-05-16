@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - AI Gesture Control</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>AI Gesture Control System</h2>
+    <div>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/contact" style="color:#00ffe7;">Contact</a>
+    </div>
+</nav>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+    <h1>Contact Us</h1>
+
+    <div class="contact-container">
+        
+        <!-- LEFT FORM -->
+        <div class="contact-form">
+
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+            <!-- SUCCESS MESSAGE -->
+            <p id="successMsg">✅ Message Sent Successfully!</p>
+
+        </div>
+
+        <!-- RIGHT INFO -->
+        <div class="contact-info">
+            <h2>Get In Touch</h2>
+            <p>We are here to help you. Feel free to reach out.</p>
+
+            <p>📧 dksahu07@gmail.com</p>
+            <p>📞 +917828013924</p>
+            <p>📍 Jabalpur, Madhya Pradesh, India</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- IMPORTANT: JS LINK -->
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

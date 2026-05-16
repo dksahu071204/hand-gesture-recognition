@@ -1,0 +1,227 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f2027;
+    color: rgb(241, 244, 242);
+    min-height: 100vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #111;
+    align-items: center;
+}
+
+nav a {
+    color: rgb(253, 255, 254);
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: cyan;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+#video {
+    width: 600px;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px;
+    border: none;
+    background: cyan;
+}
+.start-btn {
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    transform: scale(1.1);
+}
+/* Card UI */
+.start-card {
+    width: 400px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 0 20px rgba(0,255,255,0.2);
+}
+
+/* Icon */
+.icon-box {
+    font-size: 60px;
+    margin-bottom: 15px;
+    color: cyan;
+}
+
+/* Text */
+.start-card h2 {
+    color: #00ffe7;
+}
+
+.start-card p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+/* Gradient Button */
+.start-btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(45deg, #00c6ff, #7b2ff7);
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.start-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00c6ff;
+}
+#cameraSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* vertical center */
+    align-items: center;       /* horizontal center */
+    height: calc(100vh - 70px); /* nav ke niche center karega */
+    text-align: center;
+}
+
+/* Buttons row ko center aur line me lana */
+#cameraSection div {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+/* ===== CONTACT SECTION FIX ===== */
+
+.contact-section {
+    padding: 50px;
+}
+
+.contact-section h1 {
+    color: #00ffe7;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* MAIN LAYOUT */
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    width: 90%;
+    margin: auto;
+}
+
+/* LEFT SIDE */
+.contact-form {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(255,255,255,0.05);
+    color: white;
+    outline: none;
+    width: 100%;
+    margin: 4px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border: 1px solid #00ffe7;
+    box-shadow: 0 0 10px #00ffe7;
+}
+
+.contact-form textarea {
+    height: 120px;
+}
+
+.contact-form button {
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(45deg, #00c6ff, #00ffe7);
+    color: rgb(237, 234, 234);
+    cursor: pointer;
+    transition: 0.3s;
+    width:100%;
+}
+
+.contact-form button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffe7;
+}
+
+/* RIGHT SIDE */
+.contact-info {
+    width: 40%;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.contact-info h2 {
+    color: #00ffe7;
+}
+
+.contact-info p {
+    color: #ccc;
+    margin: 10px 0;
+}
+/* SUCCESS MESSAGE STYLE */
+#successMsg {
+    font-weight: bold;
+    color: #00ffe7;
+    margin-top: 15px;
+    text-align: center;
+    display: none;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - Hand Gestures Recognition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <h2>🤖 Hand Gesture</h2>
+    <div>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        
+        
+    </div>
+</nav>
+
+<div class="container">
+    <h1>Hand Gestures Recognition System</h1>
+
+    <!-- START BUTTON -->
+<div id="startSection" class="start-card">
+
+    <div class="icon-box">
+        ✋
+    </div>
+
+    <h2>Click Here To Detect Hand</h2>
+    <p>Click the button to start camera and detect hand gestures</p>
+
+    <button onclick="startDetection()" class="start-btn">
+        ▶ Click Here
+    </button>
+ 
+</div>
+</div>
+
+<!-- CAMERA + CONTROLS (Initially hidden) -->
+<div id="cameraSection" style="display: none;">
+
+    <img
+    id="video"
+    src="/video"
+    crossorigin="anonymous"
+    width="640"
+    height="480"
+>
+<canvas id="canvas" style="display:none;"></canvas>
+    <div>
+        <button onclick="stopCamera()">⏹ Stop</button>
+        <button onclick="takeSnapshot()">📸 Snapshot</button>
+        <button onclick="fullscreen()">🖥 Fullscreen</button>
+    </div>
+
+    <h2 id="gesture">Detected Gesture: </h2>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
